@@ -1,20 +1,24 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/hermesneto-dev/hermesneto-dev.github.io/main/logo.png](https://raw.githubusercontent.com/hermesneto-dev/hermesneto-dev.github.io/main/logo.png)" width="110" alt="Hermes Neto" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hermesneto-dev/hermesneto-dev.github.io/main/logo.png" width="110" alt="Hermes Neto" />
+</p>
 
-\<h1 align="center">HERMES NETO\</h1>
+<h1 align="center">HERMES NETO</h1>
 
-\<p align="center">
-&#x20; \<strong>Computer Engineering Student · Software Developer\</strong>
-&#x20; \<br/>
-&#x20; Engenharia de Computação · Universidade CEUMA
-\</p>
+<p align="center">
+  <strong>Computer Engineering Student · Software Developer</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/hermes-neto](https://www.linkedin.com/in/hermes-neto)">LinkedIn\</a> ·
-&#x20; \<a href="[https://github.com/hermesneto-dev](https://github.com/hermesneto-dev)">GitHub\</a> ·
-&#x20; \<a href="[https://wa.me/5598985431601](https://wa.me/5598985431601)">Contato\</a>
-\</p>
+<p align="center">
+  Engenharia de Computação · Universidade CEUMA
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/hermes-neto">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/hermesneto-dev">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://wa.me/5598985431601">Contato</a>
+</p>
 
 ---
 
@@ -30,68 +34,93 @@ Utilizo este espaço para documentar minha evolução técnica, compartilhar pro
 
 ## 02. Áreas de atuação
 
-| Área           | Foco                                        |
-| -------------- | ------------------------------------------- |
-| **Front-end**  | Interfaces e experiências digitais          |
-| **Back-end**   | Lógica e desenvolvimento de sistemas        |
-| **Full Stack** | Desenvolvimento de aplicações completas     |
-| **Mobile**     | Aplicações para dispositivos móveis         |
-| **Automação**  | Otimização de processos e soluções digitais |
+| Área | Foco |
+|---|---|
+| **Front-end** | Interfaces e experiências digitais |
+| **Back-end** | Lógica e desenvolvimento de sistemas |
+| **Full Stack** | Desenvolvimento de aplicações completas |
+| **Mobile** | Aplicações para dispositivos móveis |
+| **Automação** | Otimização de processos e soluções digitais |
 
 ---
 
 ## 03. Tecnologias
 
-\<p align="center">
-&#x20; \<strong>LINGUAGENS\</strong>
-&#x20; \<br/>\<br/>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,kotlin,python,c&theme=dark](https://skillicons.dev/icons?i=java,kotlin,python,c\&theme=dark)" height="64" alt="Java, Kotlin, Python e C" />
-\</p>
+**Linguagens**
 
-\<p align="center">   \<strong>DESENVOLVIMENTO WEB\</strong>   \<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,vite\&theme=dark)" height="64" alt="HTML, CSS, JavaScript, TypeScript, React e Vite" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-181818?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-181818?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-181818?style=flat-square&logo=c&logoColor=white" />
+</p>
 
-\<p align="center">   \<strong>FERRAMENTAS\</strong>   \<br/>\<br/>   \<img src="[https://skillicons.dev/icons?i=git,github,androidstudio&theme=dark](https://skillicons.dev/icons?i=git,github,androidstudio\&theme=dark)" height="64" alt="Git, GitHub e Android Studio" /> \</p>
+**Desenvolvimento Web**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-181818?style=flat-square&logo=vite&logoColor=white" />
+</p>
+
+**Ferramentas**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android_Studio-181818?style=flat-square&logo=androidstudio&logoColor=white" />
+</p>
 
 ---
 
 ## 04. Projetos em destaque
 
-| Projeto                                  | Atuação              |
-| ---------------------------------------- | -------------------- |
-| **Serviço de Avaliação PlusMedia**       | Front-end            |
-| **Sistema Portuário Evereste**           | Front-end            |
-| **Sistema de Automatização de Clínicas** | Back-end             |
-| **Loja Virtual OutfitMen**               | Front-end e Back-end |
-| **Base do Clássico DayZ**                | Launcher Mobile      |
+Projetos acadêmicos e pessoais que representam diferentes frentes de desenvolvimento.
+
+| Projeto | Atuação |
+|---|---|
+| **Serviço de Avaliação PlusMedia** | Front-end |
+| **Sistema Portuário Evereste** | Front-end |
+| **Sistema de Automatização de Clínicas** | Back-end |
+| **Loja Virtual OutfitMen** | Front-end e Back-end |
+| **Base do Clássico DayZ** | Launcher Mobile |
 
 ---
 
 ## 05. GitHub Analytics
 
-\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api?username=hermesneto-dev&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark&cache_seconds=1800](https://github-readme-stats.vercel.app/api?username=hermesneto-dev\&show_icons=true\&hide_border=true\&include_all_commits=true\&theme=github_dark\&cache_seconds=1800)"     height="170"     alt="Estatísticas do GitHub"   />   \<img     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hermesneto-dev&layout=compact&hide_border=true&theme=github_dark&cache_seconds=1800](https://github-readme-stats.vercel.app/api/top-langs/?username=hermesneto-dev\&layout=compact\&hide_border=true\&theme=github_dark\&cache_seconds=1800)"     height="170"     alt="Linguagens mais utilizadas"   /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hermesneto-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hermesneto-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=999999" alt="Linguagens mais utilizadas" />
+</p>
 
-\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=hermesneto-dev&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=hermesneto-dev\&theme=github-dark-blue\&hide_border=true)"     height="170"     alt="GitHub Streak"   /> \</p>
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=hermesneto-dev&hide_border=true&background=0D1117&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 06. Contato
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/hermes-neto](https://www.linkedin.com/in/hermes-neto)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/hermesneto-dev](https://github.com/hermesneto-dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181818?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://wa.me/5598985431601](https://wa.me/5598985431601)">
-&#x20;   \<img src="[https://img.shields.io/badge/WhatsApp-181818?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-181818?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/hermes-neto">
+    <img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/hermesneto-dev">
+    <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://wa.me/5598985431601">
+    <img src="https://img.shields.io/badge/WhatsApp-181818?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<sub>HERMES NETO · ENGENHARIA DE COMPUTAÇÃO\</sub>
-&#x20; \<br/>
-&#x20; \<sub>Construindo soluções. Desenvolvendo conhecimento.\</sub>
-\</p>
+<p align="center">
+  <sub>HERMES NETO · ENGENHARIA DE COMPUTAÇÃO</sub>
+  <br/>
+  <sub>Construindo soluções. Desenvolvendo conhecimento.</sub>
+</p>
